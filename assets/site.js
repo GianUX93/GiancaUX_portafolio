@@ -18,7 +18,7 @@
       expLabel: 'Experiencia', expHeadlinePre: '14 años trabajando en', expHeadlineHl: 'la industria digital',
       eduLabel: 'Formación académica', eduHeadlinePre: 'El aprendizaje continuo es parte de', eduHeadlineHl: 'mi día a día',
       certPlaceholder: 'Certificado', inProgress: 'En construcción', viewProject: 'Ver proyecto',
-      testimonialsLabel: 'Recomendaciones', testimonialsHeadline: 'Lo que opinan mis colegas sobre mi trabajo',
+      testimonialsLabel: 'Recomendaciones', testimonialsHeadline: 'Lo que opinan mis colegas sobre mi trabajo', seeAll: 'Ver todas →',
       contactA: '¿Tienes una idea', contactB: 'en mente?', contactC: 'démosle', contactD: 'juntos un gran diseño',
       letsTalk: 'Conversemos', footerTagline: 'Diseñador en Figma y vibecodeado con Claude por Gian Carlos Chávez Sánchez.',
       exploreLabel: 'Explorar', findMeLabel: 'Encuéntrame aquí', findMeMobile: 'Conoce más de mí aquí', vibecoded: 'Diseñado y vibecodeado con mucho ♥', backToTop: 'Volver al inicio'
@@ -40,7 +40,7 @@
       expLabel: 'Experience', expHeadlinePre: '14 years working in', expHeadlineHl: 'the digital industry',
       eduLabel: 'Education', eduHeadlinePre: 'Continuous learning is part of', eduHeadlineHl: 'my everyday life',
       certPlaceholder: 'Certificate', inProgress: 'In progress', viewProject: 'View project',
-      testimonialsLabel: 'Recommendations', testimonialsHeadline: 'What my colleagues say about my work',
+      testimonialsLabel: 'Recommendations', testimonialsHeadline: 'What my colleagues say about my work', seeAll: 'See all →',
       contactA: 'Got an idea', contactB: 'in mind?', contactC: "let's build", contactD: 'a great design together',
       letsTalk: "Let's talk", footerTagline: 'Designed in Figma and vibe-coded with Claude by Gian Carlos Chávez Sánchez.',
       exploreLabel: 'Explore', findMeLabel: 'Find me here', findMeMobile: 'Get to know me here', vibecoded: 'Designed and vibe-coded with a lot of ♥', backToTop: 'Back to top'
@@ -113,6 +113,10 @@
   }
 
   var T1 = [
+    { avatar: 'assets/testimonials/Renato-Zegarra.webp', name: 'Renato Zegarra', role: 'Design System @Laureate | Drone Visual Content Creator', linkedin: 'https://www.linkedin.com/in/renatozegarra/',
+      quote: { es: '"Gian Carlos ha demostrado una gran capacidad resolutiva en los proyectos que hemos ejecutado juntos. Como parte del Design System hemos logrado buenos avances en la optimización de componentes bajo lógicas de slots, tokens y componentes complejos. Es un profesional comprometido y con muchas ganas de seguir aprendiendo."', en: '"Gian Carlos has shown great problem-solving skills in the projects we have worked on together. As part of the Design System team, we have made great progress optimizing components using slot logic, tokens and complex components. He is a committed professional with a genuine desire to keep learning."' } },
+    { avatar: 'assets/testimonials/Jean-Cuello.webp', name: 'Jean (Jancu) Cuello', role: 'Product Owner en Zipotte', linkedin: 'https://www.linkedin.com/in/jeancuello/',
+      quote: { es: '"Es un muy buen diseñador, especialmente en UI y Design Systems. Destaca por su capacidad de ejecución, agilidad para llevar las ideas a la práctica y, sobre todo, por su buena disposición para recibir feedback y seguir mejorando. También me parece chévere ver cómo sigue explorando el vibecoding, siempre con esa curiosidad e iniciativa."', en: '"He is a very good designer, especially in UI and Design Systems. He stands out for his execution ability, agility in bringing ideas to life, and above all, his openness to feedback and continuous improvement. It\'s also great to see how he keeps exploring vibecoding with that curiosity and initiative."' } },
     { avatar: 'assets/testimonials/arturo-diaz.webp', name: 'Arturo Diaz Reynoso', role: 'Senior Product Manager | MBA (HEC Paris)', linkedin: 'https://www.linkedin.com/in/arturodiazr/',
       quote: { es: '"Lo que más me impresionó fue su capacidad de tomar un problema ambiguo o mal definido y bajarlo a diseños concretos con flujos claros, sin perder velocidad. Propone ideas en lugar de esperar... eso lo convierte en un socio de producto, no solo en un ejecutor."', en: '"What impressed me most was his ability to take an ambiguous or poorly defined problem and turn it into concrete designs with clear flows, without losing speed. He proposes ideas instead of waiting... that makes him a product partner, not just an executor."' } },
     { avatar: 'assets/testimonials/jose-felix.webp', name: 'Jose Antonio Felix Ballesteros', role: 'Tech Lead at DD360', linkedin: 'https://www.linkedin.com/in/antonio-ballesteros-550/',
@@ -123,6 +127,8 @@
       quote: { es: '"Siempre destacó por su creatividad, actitud positiva y ganas de aprender. Es alguien que no solo busca soluciones, sino que también aporta valor en cada proyecto. Se convirtió en un recurso clave para el equipo."', en: '"He always stood out for his creativity, positive attitude and eagerness to learn. He is someone who not only seeks solutions but also adds value to every project. He became a key resource for the team."' } }
   ];
   var T2 = [
+    { avatar: 'assets/testimonials/sharon-romero.webp', name: 'Sharon Romero', role: 'Design System | Tokens & Accessibility | Docente', linkedin: 'https://www.linkedin.com/in/sharonromero/',
+      quote: { es: '"Ha sido muy enriquecedor trabajar con Gian Carlos. Destaco sus conocimientos en la gestión y construcción de Design Systems, su capacidad para identificar oportunidades de mejora y proponer nuevos componentes desde las necesidades reales del producto. Resalto su criterio técnico y su actitud proactiva: ha impulsado espacios de capacitación para el equipo y promueve buenas prácticas con una genuina disposición para colaborar."', en: '"It has been very enriching to work with Gian Carlos. I highlight his knowledge in managing and building Design Systems, his ability to identify improvement opportunities and propose new components based on real product needs. I also highlight his technical judgment and proactive attitude: he has driven training sessions for the team and promotes best practices with a genuine spirit of collaboration."' } },
     { avatar: 'assets/testimonials/itzel-quiroz.webp', name: 'Itzel Quiroz Ortega', role: 'Senior Project Manager | Delivery Manager | PMO', linkedin: 'https://www.linkedin.com/in/itzel-quiroz-ortega-22386613/',
       quote: { es: '"Gian Carlo siempre ha mostrado una actitud proactiva y positiva, siempre abierto a escuchar y mejorar. Es una persona responsable, comprometida y con una muy buena comunicación."', en: '"Gian Carlo has always shown a proactive and positive attitude, always open to listening and improving. He is a responsible, committed person with very good communication."' } },
     { avatar: 'assets/testimonials/ana-reyes.webp', name: 'Ana Silvia Reyes Pérez', role: 'Ops Manager @ Revolut', linkedin: 'https://www.linkedin.com/in/anasilviareyes/',
